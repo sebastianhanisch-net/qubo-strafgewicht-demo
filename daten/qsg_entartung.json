@@ -1,0 +1,54 @@
+{
+ "anteile": {
+  "0.3": {
+   "abweichung_zum_plan_in_se": 0.574784218010926,
+   "begrenzt": {
+    "anteil": 0.00925,
+    "se": 0.0006769208779466031
+   },
+   "binär": {
+    "anteil": 0.0,
+    "se": 0.0
+   },
+   "unär": {
+    "anteil": 0.1687,
+    "se": 0.0026480210535416823
+   },
+   "unär_mehr_als_eine_optimale_auswahl": 0.2242
+  },
+  "0.5": {
+   "abweichung_zum_plan_in_se": 0.38430881872832795,
+   "begrenzt": {
+    "anteil": 0.02975,
+    "se": 0.0012013521028407948
+   },
+   "binär": {
+    "anteil": 0.0,
+    "se": 0.0
+   },
+   "unär": {
+    "anteil": 0.25235,
+    "se": 0.003071396079147071
+   },
+   "unär_mehr_als_eine_optimale_auswahl": 0.25835
+  },
+  "0.7": {
+   "abweichung_zum_plan_in_se": 1.7451067381980503,
+   "begrenzt": {
+    "anteil": 0.0014,
+    "se": 0.0002643898636483631
+   },
+   "binär": {
+    "anteil": 0.0,
+    "se": 0.0
+   },
+   "unär": {
+    "anteil": 0.3581,
+    "se": 0.003390165113973064
+   },
+   "unär_mehr_als_eine_optimale_auswahl": 0.25225
+  }
+ },
+ "formelpruefung_instanzen": 30,
+ "instanzen": 20000
+}

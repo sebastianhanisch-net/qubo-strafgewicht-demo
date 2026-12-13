@@ -1,0 +1,26 @@
+{
+ "gewichte_1_15": {
+  "median_astern_durch_vmax": 0.03125,
+  "ok_viertel_vmax": 0.8975
+ },
+ "instanzen": 2000,
+ "je_k": {
+  "1": {
+   "median_astern_durch_vmax": 0.2,
+   "ok_viertel_vmax": 0.6215
+  },
+  "2": {
+   "median_astern_durch_vmax": 0.05,
+   "ok_viertel_vmax": 1.0
+  },
+  "3": {
+   "median_astern_durch_vmax": 0.02222222222222222,
+   "ok_viertel_vmax": 1.0
+  },
+  "4": {
+   "median_astern_durch_vmax": 0.0125,
+   "ok_viertel_vmax": 1.0
+  }
+ },
+ "urteil": "erklaert"
+}
