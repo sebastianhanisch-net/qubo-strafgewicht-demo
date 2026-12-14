@@ -103,7 +103,7 @@ PRESET_HELP: dict = {
     PRESET_BISEKTION: "Bisektion (Zufalls-Seed 32): A = S ist achtmal so groß wie A*; bei den gemessenen Bisektions-Zufallsinstanzen liegt A = S im Median weit über A* (Experiment 2).",
     PRESET_EINHEIT: "Rucksack (Zufalls-Seed 5) mit Gewichtseinheit 4: alle Gewichte und das Budget mal 4, A* durch 16.",
     PRESET_SCHLUPF: "Handbeispiel C: bei A = 3 gibt es in binärer und begrenzter Kodierung einen, in unärer Kodierung neun Grundzustände.",
-    PRESET_SUCHE_MIS: "Suchkosten der unabhängigen Menge (n = 40): bei A = 20 A* bricht Annealing mit festen Temperaturfaktoren zusammen (die Temperatur wächst mit A mit; bei fester absoluter Temperatur nicht), Tabu fällt auf knapp ein Drittel (0,305).",
+    PRESET_SUCHE_MIS: "Suchkosten der unabhängigen Menge (n = 40): bei A = 20 A* bricht Annealing mit festen Temperaturfaktoren zusammen (die Temperatur wächst mit A mit; bei fester absoluter Temperatur nicht), Tabu mit fester Dauer fällt auf 0,287.",
     PRESET_SUCHE_BIS: "Suchkosten der Bisektion (n = 24): bei A = 20 A* fällt Annealing (auch bei fester absoluter Temperatur), Tabu bleibt bei 1,000.",
     PRESET_RAUSCH_MIS: "Rauschen (Annahme σ = 0,03, bezogen auf den größten Koeffizienten) auf den QUBO-Koeffizienten der gewichteten Menge: es gibt einen Rasterpunkt mit hoher Trefferquote.",
     PRESET_RAUSCH_BIS: "Rauschen (Annahme σ = 0,03, bezogen auf den größten Koeffizienten, der mit A wächst) auf den QUBO-Koeffizienten der Bisektion: das Rauschen dominiert.",

@@ -74,6 +74,17 @@ wie gut Faustregeln sie treffen, was ein zu großes A einer Suche kostet und was
 Weiter unten: die Abschnitte **🔬 Experimente 2 bis 5**, **🚧 Wo die Annahmen enden** und der Expander **📐 Mathematische Formulierung**.
 """
 )
+
+# erklaerseite:einfach:start (erzeugt von tools/set_demo_explainer.py (Website-Repo) aus tools/content/explainers/strafgewicht-erklaert.json, nicht von Hand ändern)
+with st.expander("💬 In einfachen Worten"):
+    st.markdown(
+        """
+Wer eine Regel in eine Kostenzahl (Energie) einbaut, die ein Suchprogramm möglichst klein machen soll, bestraft jede Verletzung mit einem **Strafgewicht**. Ist es zu klein, lohnt sich der Regelbruch, und die beste Lösung der Vorschrift ist unerlaubt. Die Demo berechnet für jede Aufgabe die **Mindeststrafe** exakt: Darüber sind alle besten Lösungen erlaubt und optimal, genau darauf gibt es einen Gleichstand, darunter gewinnt der Regelbruch. Dann misst sie, wie gut Faustregeln die Mindeststrafe treffen, was ein zu großes Strafgewicht einem Suchverfahren kostet und was angenommenes Rauschen in den Zahlen daran ändert. Die Bedingungen jeder Aussage stehen bei den Experimenten; sie gelten nur für die erfundenen Zufallsaufgaben der Demo.
+
+[Ausführlich und verständlich erklärt, mit Fachteil](https://sebastianhanisch.net/strafgewicht-erklaert.html)
+        """
+    )
+# erklaerseite:einfach:end
 st.markdown(TX.kernbotschaft())
 st.markdown(TX.gegenlage())
 
@@ -311,6 +322,31 @@ st.markdown(
 st.markdown("---")
 
 with st.expander("📐 Mathematische Formulierung"):
+    # erklaerseite:lesehilfe:start (erzeugt von tools/set_demo_explainer.py (Website-Repo) aus tools/content/explainers/strafgewicht-erklaert.json, nicht von Hand ändern)
+    st.markdown(
+        r"""
+**Lesehilfe.** Gegeben ist eine Aufgabe mit Zielwert f(x) über Ja/Nein-Entscheidungen x und einer Strafe pen(x), die genau für erlaubte Zustände null ist. Gesucht ist das kleinste Strafgewicht A, ab dem alle Zustände kleinster Energie erlaubt und optimal sind.
+
+| Symbol | Bedeutung |
+|---|---|
+| $x \in \{0,1\}^n$ | Zustand: $n$ Ja/Nein-Entscheidungen |
+| $f(x)$ | Zielwert (soll klein werden) |
+| $\mathrm{pen}(x)$ | Strafe: null genau für zulässige Zustände (Nebenbedingung erfüllt) |
+| $A$ | Strafgewicht, $A \ge 0$ |
+| $E(x)$ | Energie $f(x) + A \cdot \mathrm{pen}(x)$; Grundzustände sind die Zustände kleinster Energie (nicht zu verwechseln mit der Kantenmenge $E$ des Graphen in der Strafe der unabhängigen Menge) |
+| $\mathrm{opt}$ | kleinster Zielwert unter $\mathrm{pen} = 0$ |
+| $A^{*}_{\mathrm{roh}}$, $A^{*}$ | Untergrenze und ihr nicht negativer Teil, $A^{*} = \max(0, A^{*}_{\mathrm{roh}})$ |
+| $S$ | Skala: größter Koeffizient der Zielfunktion (unabhängige Menge $w_{\max}$, Bisektion $\max(\Delta, 2)$, Rucksack $v_{\max}$) |
+| $\Delta$ | größter Grad des Graphen (größte Zahl von Kanten an einem Knoten) |
+| $w_i$, $n$ | Gewicht des Knotens bzw. Gegenstands $i$; Zahl der Knoten bzw. Gegenstände |
+| $C$, $W$, $y_j$, $c_j$ | Rucksack: Budget, Gesamtgewicht, Schlupfbits und ihre Koeffizienten |
+| $k$ | Gewichtseinheit: Gewichte und Budget werden mit $k$ multipliziert |
+| $m(x)$, $x'$ | Reparaturargument: Zahl der Reparaturschritte und der dabei erreichte zulässige Zustand |
+
+[Schritt für Schritt erklärt, mit Herleitung und Literatur](https://sebastianhanisch.net/strafgewicht-erklaert.html#fachleute)
+        """
+    )
+    # erklaerseite:lesehilfe:end
     st.markdown("**Energie.** Gesucht ist ein Zustand x ∈ {0,1}ⁿ mit kleinstem Zielwert f(x) unter der Bedingung pen(x) = 0. Mit Strafgewicht A ≥ 0 wird daraus")
     st.markdown("$$E(x) = f(x) + A \\cdot \\mathrm{pen}(x)$$")
     st.markdown("**Untergrenze.** Sei opt der kleinste Zielwert unter pen = 0. Dann ist")
